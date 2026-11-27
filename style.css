@@ -1,0 +1,107 @@
+/* Загальні стилі сторінки */
+body {
+  margin: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 12pt;
+}
+
+h1 {
+  font-size: 20pt;
+}
+
+h2 {
+  font-size: 14pt;
+}
+
+code {
+  font-family: "Courier New", monospace;
+}
+
+/* Навігація: розташування за допомогою float */
+nav {
+  float: left;
+  width: 180px;
+}
+
+nav > ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  margin-left: 200px;
+}
+
+footer {
+  clear: both;
+  margin-top: 20px;
+  border-top: 1px solid black;
+}
+
+/* Кнопка "Нагору": фіксоване позиціонування */
+.to-top {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+}
+
+/* Варіант 2. Перемикачі (radio) */
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+input:checked + label {
+  color: green;
+  font-weight: bold;
+}
+
+input:disabled + label {
+  color: gray;
+  text-decoration: line-through;
+}
+
+/* Варіант 2. Flexbox і властивість order */
+.flex-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 150px;
+  background-color: gray;
+}
+
+.item {
+  width: 70px;
+  height: 70px;
+  font-family: "Times New Roman", serif;
+  font-size: 32px;
+  line-height: 70px;
+  text-align: center;
+}
+
+#item1 {
+  order: 3;
+  background-color: green;
+}
+
+#item2 {
+  order: 4;
+  background-color: blue;
+}
+
+#item3 {
+  order: 1;
+  background-color: blue;
+}
+
+#item4 {
+  order: 2;
+  background-color: red;
+}

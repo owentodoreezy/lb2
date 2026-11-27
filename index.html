@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота №2 - Варіант 2</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    header {
+      position: relative;
+      border-bottom: 1px solid black;
+    }
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <h1>Лабораторна робота №2: Каскадні таблиці стилів</h1>
+    <p>Виконав: студент групи КІУКІ-24-2 Васін В. М.</p>
+    <span class="badge">Варіант 2</span>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#css">Підключення CSS</a></li>
+      <li><a href="#radio">Перемикачі</a></li>
+      <li><a href="#flex">Flexbox</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="css">
+      <h2>1. Способи підключення CSS</h2>
+      <p>На сторінці використано три способи підключення
+        стилів. Основна таблиця стилів знаходиться у файлі
+        <code>style.css</code> і підключена тегом
+        <code>&lt;link&gt;</code>. Стилі шапки описані в
+        контейнері <code>&lt;style&gt;</code>, а це
+        <span style="color: red;">слово</span> оформлене
+        за допомогою атрибута <code>style</code>.</p>
+    </section>
+
+    <section id="radio">
+      <h2>2. Перемикачі</h2>
+      <p>Оберіть браузер, у якому переглядаєте сторінку:</p>
+      <form>
+        <div>
+          <input type="radio" id="chrome" name="browser" checked>
+          <label for="chrome">Google Chrome</label>
+        </div>
+        <div>
+          <input type="radio" id="firefox" name="browser">
+          <label for="firefox">Mozilla Firefox</label>
+        </div>
+        <div>
+          <input type="radio" id="edge" name="browser">
+          <label for="edge">Microsoft Edge</label>
+        </div>
+        <div>
+          <input type="radio" id="ie" name="browser" disabled>
+          <label for="ie">Internet Explorer</label>
+        </div>
+      </form>
+    </section>
+
+    <section id="flex">
+      <h2>3. Зміна порядку елементів (Flexbox)</h2>
+      <p>У HTML-коді блоки записані в порядку 1, 2, 3, 4, а
+        властивість <code>order</code> змінює порядок їх
+        відображення.</p>
+      <div class="flex-container">
+        <div class="item" id="item1">1</div>
+        <div class="item" id="item2">2</div>
+        <div class="item" id="item3">3</div>
+        <div class="item" id="item4">4</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Васін Володимир, КІУКІ-24-2, 2026</p>
+  </footer>
+
+  <a href="#top" class="to-top">Нагору</a>
+</body>
+</html>
